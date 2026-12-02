@@ -70,6 +70,8 @@ ADVANCED_FUNCS = {
     "بحث_ثنائي_إدراج": "bisect.insort",
     "عملية_جديدة": "multiprocessing.Process",
     "عند_اكتمال": "concurrent.futures.as_completed",
+    "مجموعة_ثريدات": "concurrent.futures.ThreadPoolExecutor",
+    "مجموعة_عمليات_نظام": "concurrent.futures.ProcessPoolExecutor",
     "كومة_بناء": "heapq.heapify",
     "كومة_دفعة": "heapq.heappush",
     "كومة_سحب": "heapq.heappop",
