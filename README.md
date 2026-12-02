@@ -136,6 +136,13 @@
 | `تقاطع_متقدم` | `intersection` | دالة/خاصية |
 | `فرق_متقدم` | `difference` | دالة/خاصية |
 | `مجموعة_فرعية` | `issubset` | دالة/خاصية |
+| `بحث_ثنائي_إدراج` | `bisect.insort` | دالة |
+| `عملية_جديدة` | `multiprocessing.Process` | دالة |
+| `عند_اكتمال` | `concurrent.futures.as_completed` | دالة |
+| `كومة_بناء` | `heapq.heapify` | دالة |
+| `كومة_دفعة` | `heapq.heappush` | دالة |
+| `كومة_سحب` | `heapq.heappop` | دالة |
+| `مرجع_ضعيف_جديد` | `weakref.ref` | دالة |
 
 ## الملفات
 
