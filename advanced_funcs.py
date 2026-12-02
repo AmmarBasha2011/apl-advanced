@@ -67,6 +67,13 @@ ADVANCED_FUNCS = {
     "دالة_فئة_واصف": "classmethod",
     "دالة_ثابتة_واصف": "staticmethod",
     "خاصية_مخزنة_مؤقتا_دالة": "cached_property",
+    "بحث_ثنائي_إدراج": "bisect.insort",
+    "عملية_جديدة": "multiprocessing.Process",
+    "عند_اكتمال": "concurrent.futures.as_completed",
+    "كومة_بناء": "heapq.heapify",
+    "كومة_دفعة": "heapq.heappush",
+    "كومة_سحب": "heapq.heappop",
+    "مرجع_ضعيف_جديد": "weakref.ref",
 }
 
 ADVANCED_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(ADVANCED_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
