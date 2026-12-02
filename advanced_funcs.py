@@ -6,6 +6,7 @@ Covers: Decorators, Metaclasses, Packages, Data Structures, Concurrency, Types, 
 ADVANCED_FUNCS = {
     # === Advanced Decorators ===
     "@يلتف": "functools.wraps",
+    "@wraps_دالة": "functools.wraps",
     "@كاش_دالة": "functools.cache",
     "@خاصية_مخزنة_دالة": "functools.cached_property",
     "@ترتيب_كامل": "functools.total_ordering",
