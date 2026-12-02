@@ -6,6 +6,7 @@ Covers: Decorators, Metaclasses, Packages, Data Structures, Concurrency, Types, 
 ADVANCED_FUNCS = {
     # === Advanced Decorators ===
     "@يلتف": "functools.wraps",
+    "@wraps_دالة": "functools.wraps",
     "@كاش_دالة": "functools.cache",
     "@خاصية_مخزنة_دالة": "functools.cached_property",
     "@ترتيب_كامل": "functools.total_ordering",
@@ -70,6 +71,8 @@ ADVANCED_FUNCS = {
     "بحث_ثنائي_إدراج": "bisect.insort",
     "عملية_جديدة": "multiprocessing.Process",
     "عند_اكتمال": "concurrent.futures.as_completed",
+    "مجموعة_ثريدات": "concurrent.futures.ThreadPoolExecutor",
+    "مجموعة_عمليات_نظام": "concurrent.futures.ProcessPoolExecutor",
     "كومة_بناء": "heapq.heapify",
     "كومة_دفعة": "heapq.heappush",
     "كومة_سحب": "heapq.heappop",
